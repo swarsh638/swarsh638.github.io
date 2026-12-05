@@ -329,7 +329,14 @@ body.gold .btn.pri{background:linear-gradient(135deg,#f3d98b,#c9a046);color:#1a1
 .g-classic .spine:nth-child(1){--c1:#ece6d2;--c2:#bdb49a}.g-classic .spine:nth-child(1) .st,.g-classic .spine:nth-child(1) .sa{color:#1f1a10}.g-classic .spine:nth-child(2){--c1:#6b7b3a;--c2:#3c4620}.g-classic .spine:nth-child(3){--c1:#f4f1ec;--c2:#d3cdc4}.g-classic .spine:nth-child(3) .st,.g-classic .spine:nth-child(3) .sa{color:#c4472f}
 .g-rom .spine{--c1:#f3ece6;--c2:#d9cfc6}.g-rom .spine .st,.g-rom .spine .sa{color:#5a2c3a}.g-rom .spine:nth-child(2){--c1:#3a9a9a;--c2:#1f5f60}.g-rom .spine:nth-child(2) .st,.g-rom .spine:nth-child(2) .sa{color:#fff}.g-rom .spine:nth-child(3){--c1:#e8eef8;--c2:#c3cfe3}.g-rom .spine:nth-child(4){--c1:#efe5d6;--c2:#d3c2a8}.g-rom .spine:nth-child(5){--c1:#f6dfe0;--c2:#e3b8bb}.g-rom .spine:nth-child(6){--c1:#dff0dc;--c2:#b6d6b0}
 .g-hp .spine:nth-child(1){--c1:#1d2a5a;--c2:#0e1430}.g-hp .spine:nth-child(2){--c1:#1f5a3a;--c2:#0f2e1d}.g-hp .spine:nth-child(3){--c1:#2a5f86;--c2:#143047}.g-hp .spine:nth-child(4){--c1:#3d6fa8;--c2:#1e3a5a}.g-hp .spine:nth-child(5){--c1:#d0603a;--c2:#7a2f17}.g-hp .spine:nth-child(6){--c1:#e8862a;--c2:#9a4f10}.g-hp .spine:nth-child(7){--c1:#4b2a7a;--c2:#24123e}
-@media(max-width:640px){.spine{width:40px}.spines{gap:6px}}
+@media(max-width:640px){.quote br{display:none}.quote p{font-size:22px}.spine{width:40px}.spines{gap:6px}}
+
+
+.quote{position:relative;max-width:720px;margin:0 0 38px;padding:4px 0 4px 26px;border-left:3px solid var(--accent)}
+.quote:before{content:"\201C";position:absolute;left:14px;top:-46px;font-family:Georgia,serif;font-size:120px;line-height:1;color:var(--accent);opacity:.25;pointer-events:none}
+.quote p{font-family:var(--fd);font-size:clamp(21px,2.5vw,31px);line-height:1.3;font-weight:600;letter-spacing:-.02em;color:var(--fg)}
+.quote p em{font-style:italic;color:var(--accent)}
+.quote cite{display:block;margin-top:14px;font-style:normal;font-family:var(--fm);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue,var(--muted))}
 
 /* responsive */
 @media(max-width:900px){.g3,.g4{grid-template-columns:repeat(2,1fr)}.links{display:none}}
@@ -377,14 +384,14 @@ body.gold .btn.pri{background:linear-gradient(135deg,#f3d98b,#c9a046);color:#1a1
     <div class="wrap hero-inner">
       <div class="kicker">Builder · Maker · Founder-in-progress</div>
       <h1>Swarsh<br><em>Tode.</em></h1>
-      <p class="lead">I build hardware that senses the world, apps that fix real problems, and brands I intend to own. Every idea gets the same treatment: sketch it, wire it, ship it.</p>
+      <blockquote class="quote"><p>You don't have to be <em>great</em> to start,<br>but you have to <em>start</em> to be great.</p><cite>Zig Ziglar · the rule I build by. Let's go.</cite></blockquote>
       <div class="hero-row">
         <a href="#ventures" class="btn pri">See my work →</a>
         <a href="https://instagram.com/438_swarsh" class="btn" target="_blank" rel="noopener">Instagram ↗</a>
       </div>
       <div class="stats">
         <div class="stat"><b>4</b><span>ventures in motion</span></div>
-        <div class="stat"><b>6</b><span>tech builds</span></div>
+        <div class="stat"><b>7</b><span>tech builds</span></div>
         <div class="stat"><b>3</b><span>apps in development</span></div>
         <div class="stat"><b>1</b><span>holding company in the making</span></div>
       </div>
@@ -524,19 +531,27 @@ body.gold .btn.pri{background:linear-gradient(135deg,#f3d98b,#c9a046);color:#1a1
         <div class="tags"><span class="tag">Piezo</span><span class="tag">Power mgmt</span><span class="tag">ESP32</span></div>
       </div>
       <div class="card rv">
-        <div class="top"><span class="status">In progress</span></div>
+        <div class="top"><span class="status live">✓ Completed</span></div>
         <h3>J.A.R.V.I.S.</h3>
-        <div class="sub">Personal AI assistant</div>
+        <div class="sub">Personal AI assistant · built for me, never for production</div>
         <p>My own Iron Man-style assistant with a glowing circular HUD, wake-word voice, system control, web search, email, and laptop ↔ phone sync.</p>
         <dl class="spec"><dt>Laptop</dt><dd>ASUS ZenBook 14 (Windows)</dd><dt>Phone</dt><dd>OnePlus Nord CE 6 Lite 5G</dd><dt>Also</dt><dd>Weather, news, notifications, file sync, remote commands</dd></dl>
         <div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">AI</span></div>
       </div>
-      <div class="card span2 rv">
-        <div class="top"><span class="status">Building</span></div>
+      <div class="card rv">
+        <div class="top"><span class="status live">Ready</span></div>
         <h3>Winter Arc</h3>
-        <div class="sub">Android fitness tracker · Heading to Play Store</div>
-        <p>Workouts, food and macros, steps, habits and progress charts, with Google-linked accounts and per-user customisation. I built it for my own training arc, and I'll release it publicly with its own Instagram page.</p>
+        <div class="sub">Android fitness tracker · Ready to launch</div>
+        <p>Workouts, food and macros, steps, habits and progress charts, with Google-linked accounts and per-user customisation. I built it for my own training arc, and it's ready for the Play Store with its own Instagram page.</p>
         <div class="tags"><span class="tag">Android</span><span class="tag">Firebase</span><span class="tag">Health-tech</span></div>
+      </div>
+      <div class="card rv">
+        <div class="top"><span class="status live">✓ Completed</span></div>
+        <h3>ESP32 Wi-Fi Finder</h3>
+        <div class="sub">Hardware + web dashboard</div>
+        <p>An ESP32 that scans the Wi-Fi networks around it and shows them live on its own website, so you can see what's nearby from any phone or laptop.</p>
+        <ul><li>Network names, signal strength and channel</li><li>Hosted straight from the ESP32</li></ul>
+        <div class="tags"><span class="tag">ESP32</span><span class="tag">Wi-Fi</span><span class="tag">Web</span></div>
       </div>
     </div>
   </div>
